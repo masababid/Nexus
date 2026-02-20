@@ -1,0 +1,5 @@
+{
+  "name": "Nexus Outreach Agent",
+  "description": "A sophisticated AI-powered LinkedIn lead qualification and human-in-the-loop outreach platform. It scores leads based on intent and generates highly personalized, non-salesy messages for human approval.",
+  "requestFramePermissions": []
+}
